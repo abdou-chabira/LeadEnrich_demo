@@ -11,7 +11,7 @@
 - Idempotency support with Idempotency-Key header
 - Rate limiting using Redis
 - Monitoring endpoint for system stats
-- Dockerized & production-ready
+- Runs with Docker Compose
 
 ## Run locally
 
