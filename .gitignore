@@ -1,1 +1,6 @@
 .env
+localhost_env.env
+*.sqlite3
+.DS_Store
+.ignore
+__pycache__/
